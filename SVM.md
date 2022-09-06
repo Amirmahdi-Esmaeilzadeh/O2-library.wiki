@@ -20,6 +20,7 @@ In the end, you can predict a test image or get the score by:
 or 
 `model.score()`
 
-O2 is just like oxygen for data scientists
-Read and fit models in Only2 line
+_###**O2 is just like oxygen for data scientists**_
+
+_###**Read and fit models in Only2 line**_
 
